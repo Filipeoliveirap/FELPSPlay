@@ -1,10 +1,10 @@
-# FELPSPlay - Jogo de Tabuleiro
+# EduPlay - Jogo de Tabuleiro
 
 **Disciplina:** Padrões de Projeto de Software   
 **Professor:** José de Sousa Barros  
 **Curso:** Sistemas para Internet - IFPB
 
-O FELPSPlay é um jogo de tabuleiro digital, desenvolvido como projeto acadêmico para aplicação de padrões de projeto em Java. O objetivo do jogo é que jogadores avancem pelo tabuleiro, enfrentem desafios e acumulem pontos até o final do jogo.
+O EduPlay é um jogo de tabuleiro digital, desenvolvido como projeto acadêmico para aplicação de padrões de projeto em Java. O objetivo do jogo é que jogadores avancem pelo tabuleiro, enfrentem desafios e acumulem pontos até o final do jogo.
 
 ## Regras do Jogo
 
@@ -19,7 +19,7 @@ O FELPSPlay é um jogo de tabuleiro digital, desenvolvido como projeto acadêmic
 
 ## Diagrama de Classes:
 
-![Diagrama de Classes](Jogo disciplina de padrões de projeto.png)
+![Diagrama de Classes](diagrama-de-classe.png)
 
 ## Padrões de Projeto Aplicados
 
